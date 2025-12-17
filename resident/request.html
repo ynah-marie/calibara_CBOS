@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Requests</title>
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+
+.table-container {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #D2DCB6;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #A1BC98;
+}
+
+th {
+  background-color: #A1BC98;
+  color: #2f3a2f;
+  font-weight: bold;
+}
+
+td.status-pending {
+  color: #d97e0f;
+  font-weight: bold;
+}
+
+td.status-approved {
+  color: #2f7a2f;
+  font-weight: bold;
+}
+
+td.status-rejected {
+  color: #a12f2f;
+  font-weight: bold;
+}
+
+.ok-btn {
+  display: block;
+  width: 150px;
+  margin: 30px auto 0;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  background-color: #778873;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.ok-btn:hover {
+  background-color: #556B55;
+}
+</style>
+</head>
+<body>
+
+<header>
+  Resident Dashboard - My Requests
+</header>
+
+<div class="table-container">
+  <h2 style="text-align:center;">My Submitted Requests</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Request Type</th>
+        <th>Document/Report</th>
+        <th>Submission Date</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Document Request</td>
+        <td>Barangay Clearance</td>
+        <td>2025-12-17</td>
+        <td class="status-approved">Approved</td>
+      </tr>
+      <tr>
+        <td>Incident Report</td>
+        <td>Noise Complaint</td>
+        <td>2025-12-16</td>
+        <td class="status-pending">Pending</td>
+      </tr>
+      <tr>
+        <td>Document Request</td>
+        <td>Certificate of Residency</td>
+        <td>2025-12-15</td>
+        <td class="status-rejected">Rejected</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <a href="dashboard.html" class="ok-btn">Back to Dashboard</a>
+</div>
+
+</body>
+</html>
